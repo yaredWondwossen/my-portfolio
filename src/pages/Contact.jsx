@@ -45,7 +45,13 @@ function Contact() {
         <form
           className="contact-form"
           onSubmit={handleSubmit}
-        >          <input
+        <label htmlFor="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="you@example.com"
+            requiredinput
             id="name"
             type="text"
             name="name"
