@@ -239,33 +239,6 @@ img {
    Responsive Design
 ========================= */
 
-@media (max-width: 768px) {
-  .container {
-    width: 92%;
-  }
-
-  section {
-    padding: 60px 0;
-  }
-
-  .grid {
-    gap: 18px;
-  }
-}
-
-@media (max-width: 480px) {
-  .container {
-    width: 94%;
-  }
-
-  section {
-    padding: 45px 0;
-  }
-
-  .card {
-    padding: 18px;
-  }
-}
 
 /* =========================
    Accessibility
